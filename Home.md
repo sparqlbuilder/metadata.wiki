@@ -11,7 +11,7 @@ Usage: java org.sparqlbuilder.metadata.crawler.sparql.RDFsCrawler [options]
 　　　　　     2. to crawl whole data in the endpoint
 　　　　　　           -ac endpointURL crawlName outputFileName  
 　　　　　     3. to crawl the specified graph in the endpoint  
-	              -gc endpointURL crawlName graphURI outputFileName  
+	              -gc _endpointURL_ _crawlName_ _graphURI_ _outputFileName_  
 
 
 
