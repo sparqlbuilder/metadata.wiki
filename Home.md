@@ -4,4 +4,14 @@ The SPARQL Builder Metadata crawler accesses a SPARQL Endpoint and crawl it to g
 
 ## How to run the crawler
 
+Usage: java org.sparqlbuilder.metadata.crawler.sparql.RDFsCrawler [options]
+　　　　  [options]
+　　　　       1. to print a list of graphURIs"
+　　　　            -g endpointURL
+　　　　　     2. to crawl whole data in the endpoint
+　　　　　　         -ac endpointURL crawlName outputFileName
+　　　　　     3. to crawl the specified graph in the endpoint
+	            -gc endpointURL crawlName graphURI outputFileName
+
+
 
